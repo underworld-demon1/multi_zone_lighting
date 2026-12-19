@@ -1,0 +1,9 @@
+# Simulation outputs
+sim
+lighting.vcd
+
+# Tool/build outputs
+build/
+*.log
+*.tmp
+.DS_Store
