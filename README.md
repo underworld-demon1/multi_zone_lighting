@@ -141,7 +141,7 @@ ALL 16 TESTS PASSED
 - Jay Prakash Nayak
 - Sourav Sundar Sahoo
 - Pritam Dash
-- Member 4 — update with the correct name before publishing
+
 
 ## Course
 
