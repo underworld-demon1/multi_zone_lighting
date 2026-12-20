@@ -1,6 +1,6 @@
 # Multi-Zone Lighting Control System
 
-**Group 12 | FPGA Programming for IoT (CSE 2596)**  
+
 **Platform:** Vicharak Shrike Lite (SLG47910V)  
 **HDL:** Verilog HDL
 
@@ -136,19 +136,6 @@ ALL 16 TESTS PASSED
 - When B4 is held, zones 1–3 cannot be turned off independently.
 - The LEDs are low-voltage demonstrations and do not directly switch mains-powered lamps.
 
-## Contributors
-
-- Jay Prakash Nayak
-- Sourav Sundar Sahoo
-- Pritam Dash
-
-
-## Course
-
-FPGA Programming for IoT — CSE 2596  
-Department of CSE (Internet of Things)  
-Siksha 'O' Anusandhan  
-Academic Session: 2026–27
 
 ## License
 
